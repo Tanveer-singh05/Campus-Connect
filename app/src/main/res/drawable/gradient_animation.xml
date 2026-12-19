@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+    <!-- State 1: Light Blue Mist -->
+    <item android:duration="5000">
+        <shape>
+            <gradient
+                android:startColor="#E0EAFC"
+                android:endColor="#CFDEF3"
+                android:angle="0" />
+        </shape>
+    </item>
+    <!-- State 2: Soft Peach to Blue -->
+    <item android:duration="5000">
+        <shape>
+            <gradient
+                android:startColor="#FFF1EB"
+                android:endColor="#ACE0F9"
+                android:angle="45" />
+        </shape>
+    </item>
+    <!-- State 3: Lavender to White -->
+    <item android:duration="5000">
+        <shape>
+            <gradient
+                android:startColor="#E9DEF1"
+                android:endColor="#FBFCD9"
+                android:angle="90" />
+        </shape>
+    </item>
+    <!-- State 4: Pink Mist to Blue -->
+    <item android:duration="5000">
+        <shape>
+            <gradient
+                android:startColor="#F3E7E9"
+                android:endColor="#E3EEFF"
+                android:angle="135" />
+        </shape>
+    </item>
+</animation-list>
